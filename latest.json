@@ -1,0 +1,9 @@
+{
+  "version": "2.5.0",
+  "file": "packages/huat-showdown-2.5.0.tar.gz",
+  "sha256": "dd867c31ab68eb573bdd64dbb49e6b4521abd82782ace6e74ed32a7643bae579",
+  "size": 4330645,
+  "notes": "First version of the Mac app.",
+  "minApp": "1",
+  "released": "2026-12-27T11:53:33.964Z"
+}
