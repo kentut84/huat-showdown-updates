@@ -1,9 +1,9 @@
 {
-  "version": "2.6.27",
-  "file": "packages/huat-showdown-2.6.27.tar.gz",
-  "sha256": "8aa862b53cc3038d1469b1a40925151571a3ac6565bc43fdb4687cae01d0f81b",
-  "size": 3851010,
-  "notes": "The join QR code shows the Shanghai pin-ups logo too.",
+  "version": "2.6.28",
+  "file": "packages/huat-showdown-2.6.28.tar.gz",
+  "sha256": "d6c2db4ddd22181839a5858906b685c5c92172ec831f1b3cd167b0dd5b14ff2d",
+  "size": 3851023,
+  "notes": "How to play slides keep the same size, with the dots in one place.",
   "minApp": "1",
-  "released": "2026-12-28T06:04:46.586Z"
+  "released": "2026-12-28T06:35:31.680Z"
 }
