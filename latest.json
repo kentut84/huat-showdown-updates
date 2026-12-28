@@ -1,9 +1,9 @@
 {
-  "version": "2.6.19",
-  "file": "packages/huat-showdown-2.6.19.tar.gz",
-  "sha256": "c71f856c4f4ce3819bc8f010b17f36ee138eac5855ecba9c291d04f2827eea01",
-  "size": 3665763,
-  "notes": "The Y toast stays 8 seconds.",
+  "version": "2.6.20",
+  "file": "packages/huat-showdown-2.6.20.tar.gz",
+  "sha256": "4c947e7fa00b77c20a0ce8c45682c427c794840e3404397eb9db1475c2bd8e89",
+  "size": 3665815,
+  "notes": "Instagram box now has @heykenyap too.",
   "minApp": "1",
-  "released": "2026-12-28T05:26:10.697Z"
+  "released": "2026-12-28T05:27:38.571Z"
 }
