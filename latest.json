@@ -1,9 +1,9 @@
 {
-  "version": "2.6.11",
-  "file": "packages/huat-showdown-2.6.11.tar.gz",
-  "sha256": "3d7073d5b9bdfd7ba32c496d813f827762fa6d0119b27afad6670c0032ba8f12",
-  "size": 3738912,
-  "notes": "Card back wording shows Saved when you press Save.",
+  "version": "2.6.12",
+  "file": "packages/huat-showdown-2.6.12.tar.gz",
+  "sha256": "6de677d67320ff843642c69051f75837885dfcd66a9b85074a1556539b768009",
+  "size": 3739102,
+  "notes": "Check for updates now sees new versions straight away.",
   "minApp": "1",
-  "released": "2026-12-28T04:57:27.339Z"
+  "released": "2026-12-28T05:00:00.552Z"
 }
