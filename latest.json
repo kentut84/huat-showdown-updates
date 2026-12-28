@@ -1,9 +1,9 @@
 {
-  "version": "2.6.14",
-  "file": "packages/huat-showdown-2.6.14.tar.gz",
-  "sha256": "c1d284abd5614e91b5ccb88b3255cf9c1e14eba97492aa2a321d1ac6f58bfaa4",
-  "size": 3665428,
-  "notes": "Test players get names like Alice Bot.",
+  "version": "2.6.15",
+  "file": "packages/huat-showdown-2.6.15.tar.gz",
+  "sha256": "89a5a8d9fa4af6c7658bc5de6bd8299214730a8bc82610d263e29f6f4192c35d",
+  "size": 3665331,
+  "notes": "Yam seng voice is an on/off switch in Settings.",
   "minApp": "1",
-  "released": "2026-12-28T05:03:18.399Z"
+  "released": "2026-12-28T05:07:17.948Z"
 }
