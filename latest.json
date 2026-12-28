@@ -1,9 +1,9 @@
 {
-  "version": "2.6.5",
-  "file": "packages/huat-showdown-2.6.5.tar.gz",
-  "sha256": "a079a01aa575f69188a6c4f6f5f2d5c9cf4b0caf353f5ed074ec1821aa65a740",
-  "size": 3738082,
-  "notes": "Settings in two even columns; card backs show IG @apolloresearchstudio.",
+  "version": "2.6.6",
+  "file": "packages/huat-showdown-2.6.6.tar.gz",
+  "sha256": "a38fefcbc5b63ab8edf69950540acd7573d7b1fdc16878176ab8a906f6165b35",
+  "size": 3737875,
+  "notes": "Instagram link in Settings, and the settings sit in two even columns.",
   "minApp": "1",
-  "released": "2026-12-28T04:30:46.223Z"
+  "released": "2026-12-28T04:32:26.992Z"
 }
