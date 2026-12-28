@@ -1,9 +1,9 @@
 {
-  "version": "2.6.4",
-  "file": "packages/huat-showdown-2.6.4.tar.gz",
-  "sha256": "9643013b59d85a5239f258689415f5d585eae53581a13896fd67e51fec24d5dd",
-  "size": 3738061,
-  "notes": "Settings are laid out in two even columns.",
+  "version": "2.6.5",
+  "file": "packages/huat-showdown-2.6.5.tar.gz",
+  "sha256": "a079a01aa575f69188a6c4f6f5f2d5c9cf4b0caf353f5ed074ec1821aa65a740",
+  "size": 3738082,
+  "notes": "Settings in two even columns; card backs show IG @apolloresearchstudio.",
   "minApp": "1",
-  "released": "2026-12-28T04:29:42.739Z"
+  "released": "2026-12-28T04:30:46.223Z"
 }
