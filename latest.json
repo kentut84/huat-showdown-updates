@@ -1,9 +1,9 @@
 {
-  "version": "2.5.0",
-  "file": "packages/huat-showdown-2.5.0.tar.gz",
-  "sha256": "dd867c31ab68eb573bdd64dbb49e6b4521abd82782ace6e74ed32a7643bae579",
-  "size": 4330645,
-  "notes": "First version of the Mac app.",
+  "version": "2.6.3",
+  "file": "packages/huat-showdown-2.6.3.tar.gz",
+  "sha256": "dc8f2b12ef8ea94813bbe40302cefbe3e971988f0091de962e88e57a6a943686",
+  "size": 3738052,
+  "notes": "Comic Limited Edition card design (replaces Folk Art) and a tidier Yam seng toast.",
   "minApp": "1",
-  "released": "2026-12-27T11:53:33.964Z"
+  "released": "2026-12-28T04:27:49.530Z"
 }
