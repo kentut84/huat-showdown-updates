@@ -1,9 +1,9 @@
 {
-  "version": "2.6.9",
-  "file": "packages/huat-showdown-2.6.9.tar.gz",
-  "sha256": "03b4adeb1644d939c12aa5a685753d2ad5b3683734e4758f2ceb81c38086984d",
-  "size": 3738680,
-  "notes": "Card back wording: type two spaces for a middle dot.",
+  "version": "2.6.10",
+  "file": "packages/huat-showdown-2.6.10.tar.gz",
+  "sha256": "26ec5f6f155ceeb0902d492a8e5c075f567d1d1e3b51bd08fdd7dca46d9ffb2d",
+  "size": 3738682,
+  "notes": "Card back wording: double space creates a middle dot.",
   "minApp": "1",
-  "released": "2026-12-28T04:54:52.027Z"
+  "released": "2026-12-28T04:55:21.948Z"
 }
