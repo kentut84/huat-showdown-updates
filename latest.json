@@ -1,9 +1,9 @@
 {
-  "version": "2.6.24",
-  "file": "packages/huat-showdown-2.6.24.tar.gz",
-  "sha256": "8a5360100df2e2b536a1ad08ac6782758675c0f9b2e572cbdee9bfe92b5b6e4c",
-  "size": 3667088,
-  "notes": "Lobby credits both Instagram handles.",
+  "version": "2.6.25",
+  "file": "packages/huat-showdown-2.6.25.tar.gz",
+  "sha256": "732489317808ce762e3c334c45d7afcc1d91dbee09baa05d7f801315d7279ad5",
+  "size": 3667078,
+  "notes": "Lobby tidy-up: rules clear of the buttons, credits under the seats.",
   "minApp": "1",
-  "released": "2026-12-28T05:54:31.620Z"
+  "released": "2026-12-28T05:59:02.789Z"
 }
