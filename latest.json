@@ -1,9 +1,9 @@
 {
-  "version": "2.6.23",
-  "file": "packages/huat-showdown-2.6.23.tar.gz",
-  "sha256": "0f3ff6cf2c9f1ae2d152b10799c58d6351f306cf640adc2d43a853b8fb126094",
-  "size": 3666978,
-  "notes": "The 3/6 swap explains that it covers the table tiles too.",
+  "version": "2.6.24",
+  "file": "packages/huat-showdown-2.6.24.tar.gz",
+  "sha256": "8a5360100df2e2b536a1ad08ac6782758675c0f9b2e572cbdee9bfe92b5b6e4c",
+  "size": 3667088,
+  "notes": "Lobby credits both Instagram handles.",
   "minApp": "1",
-  "released": "2026-12-28T05:51:37.289Z"
+  "released": "2026-12-28T05:54:31.620Z"
 }
