@@ -1,9 +1,9 @@
 {
-  "version": "2.6.8",
-  "file": "packages/huat-showdown-2.6.8.tar.gz",
-  "sha256": "f0647803af931d0d7e196c55630c64fc603a4cf1b120fe6d881e930bb65ea610",
-  "size": 3738505,
-  "notes": "The Yam seng toast no longer blinks.",
+  "version": "2.6.9",
+  "file": "packages/huat-showdown-2.6.9.tar.gz",
+  "sha256": "03b4adeb1644d939c12aa5a685753d2ad5b3683734e4758f2ceb81c38086984d",
+  "size": 3738680,
+  "notes": "Card back wording: type two spaces for a middle dot.",
   "minApp": "1",
-  "released": "2026-12-28T04:35:59.020Z"
+  "released": "2026-12-28T04:54:52.027Z"
 }
