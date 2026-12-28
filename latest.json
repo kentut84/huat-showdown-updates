@@ -1,9 +1,9 @@
 {
-  "version": "2.6.22",
-  "file": "packages/huat-showdown-2.6.22.tar.gz",
-  "sha256": "5fa89d4f4f130773206a8b88981fb79557936512be9afdf968dc9bb498fc8dce",
-  "size": 3666953,
-  "notes": "House rules show in How to play, and pop up on the TV when turned on mid-game.",
+  "version": "2.6.23",
+  "file": "packages/huat-showdown-2.6.23.tar.gz",
+  "sha256": "0f3ff6cf2c9f1ae2d152b10799c58d6351f306cf640adc2d43a853b8fb126094",
+  "size": 3666978,
+  "notes": "The 3/6 swap explains that it covers the table tiles too.",
   "minApp": "1",
-  "released": "2026-12-28T05:42:36.900Z"
+  "released": "2026-12-28T05:51:37.289Z"
 }
