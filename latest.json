@@ -1,9 +1,9 @@
 {
-  "version": "2.6.21",
-  "file": "packages/huat-showdown-2.6.21.tar.gz",
-  "sha256": "32f1ad79ceb44e0e135ab7caa0a6ae1dc1510097fec775134065483a4b6db000",
-  "size": 3665816,
-  "notes": "Bigger Host settings heading.",
+  "version": "2.6.22",
+  "file": "packages/huat-showdown-2.6.22.tar.gz",
+  "sha256": "5fa89d4f4f130773206a8b88981fb79557936512be9afdf968dc9bb498fc8dce",
+  "size": 3666953,
+  "notes": "House rules show in How to play, and pop up on the TV when turned on mid-game.",
   "minApp": "1",
-  "released": "2026-12-28T05:29:29.721Z"
+  "released": "2026-12-28T05:42:36.900Z"
 }
