@@ -1,9 +1,9 @@
 {
-  "version": "2.6.25",
-  "file": "packages/huat-showdown-2.6.25.tar.gz",
-  "sha256": "732489317808ce762e3c334c45d7afcc1d91dbee09baa05d7f801315d7279ad5",
-  "size": 3667078,
-  "notes": "Lobby tidy-up: rules clear of the buttons, credits under the seats.",
+  "version": "2.6.26",
+  "file": "packages/huat-showdown-2.6.26.tar.gz",
+  "sha256": "d996fef82a0081fd1ed73c8190c741c9bbd13388cc69818c1710c704bca734f9",
+  "size": 3732394,
+  "notes": "The join QR code shows the Comic deck's logo.",
   "minApp": "1",
-  "released": "2026-12-28T05:59:02.789Z"
+  "released": "2026-12-28T06:03:03.765Z"
 }
