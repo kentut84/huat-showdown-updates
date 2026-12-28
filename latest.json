@@ -1,9 +1,9 @@
 {
-  "version": "2.6.28",
-  "file": "packages/huat-showdown-2.6.28.tar.gz",
-  "sha256": "d6c2db4ddd22181839a5858906b685c5c92172ec831f1b3cd167b0dd5b14ff2d",
-  "size": 3851023,
-  "notes": "How to play slides keep the same size, with the dots in one place.",
+  "version": "2.6.29",
+  "file": "packages/huat-showdown-2.6.29.tar.gz",
+  "sha256": "5f005b98867696b6c934b586479a4bd509f543504ab9155fec887e520f0f550e",
+  "size": 3851305,
+  "notes": "The Comic deck gets its own card back.",
   "minApp": "1",
-  "released": "2026-12-28T06:35:31.680Z"
+  "released": "2026-12-28T06:43:00.810Z"
 }
