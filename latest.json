@@ -1,9 +1,9 @@
 {
-  "version": "2.6.17",
-  "file": "packages/huat-showdown-2.6.17.tar.gz",
-  "sha256": "1592e7d197b25e5f416cf1bd35028ffe77c5a409e2c490d82d4708125f9819f0",
-  "size": 3665614,
-  "notes": "Sound switch is gold with white words.",
+  "version": "2.6.18",
+  "file": "packages/huat-showdown-2.6.18.tar.gz",
+  "sha256": "61e35af519ac625c7df0c05246787cf1c6e22087fecc9ef7338ae484922235de",
+  "size": 3665763,
+  "notes": "Host bar shows keyboard shortcuts.",
   "minApp": "1",
-  "released": "2026-12-28T05:13:26.463Z"
+  "released": "2026-12-28T05:20:07.174Z"
 }
