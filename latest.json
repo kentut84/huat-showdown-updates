@@ -1,9 +1,9 @@
 {
-  "version": "2.6.26",
-  "file": "packages/huat-showdown-2.6.26.tar.gz",
-  "sha256": "d996fef82a0081fd1ed73c8190c741c9bbd13388cc69818c1710c704bca734f9",
-  "size": 3732394,
-  "notes": "The join QR code shows the Comic deck's logo.",
+  "version": "2.6.27",
+  "file": "packages/huat-showdown-2.6.27.tar.gz",
+  "sha256": "8aa862b53cc3038d1469b1a40925151571a3ac6565bc43fdb4687cae01d0f81b",
+  "size": 3851010,
+  "notes": "The join QR code shows the Shanghai pin-ups logo too.",
   "minApp": "1",
-  "released": "2026-12-28T06:03:03.765Z"
+  "released": "2026-12-28T06:04:46.586Z"
 }
