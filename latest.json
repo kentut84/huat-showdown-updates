@@ -1,9 +1,9 @@
 {
-  "version": "2.6.20",
-  "file": "packages/huat-showdown-2.6.20.tar.gz",
-  "sha256": "4c947e7fa00b77c20a0ce8c45682c427c794840e3404397eb9db1475c2bd8e89",
-  "size": 3665815,
-  "notes": "Instagram box now has @heykenyap too.",
+  "version": "2.6.21",
+  "file": "packages/huat-showdown-2.6.21.tar.gz",
+  "sha256": "32f1ad79ceb44e0e135ab7caa0a6ae1dc1510097fec775134065483a4b6db000",
+  "size": 3665816,
+  "notes": "Bigger Host settings heading.",
   "minApp": "1",
-  "released": "2026-12-28T05:27:38.571Z"
+  "released": "2026-12-28T05:29:29.721Z"
 }
