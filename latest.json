@@ -1,9 +1,9 @@
 {
-  "version": "2.6.12",
-  "file": "packages/huat-showdown-2.6.12.tar.gz",
-  "sha256": "6de677d67320ff843642c69051f75837885dfcd66a9b85074a1556539b768009",
-  "size": 3739102,
-  "notes": "Check for updates now sees new versions straight away.",
+  "version": "2.6.13",
+  "file": "packages/huat-showdown-2.6.13.tar.gz",
+  "sha256": "dfd7fdcfcf24dba922a49da30746ce3914423d0d5948ccb2e118b092bd10c124",
+  "size": 3665284,
+  "notes": "Yam seng voice is now just your recording, or off.",
   "minApp": "1",
-  "released": "2026-12-28T05:00:00.552Z"
+  "released": "2026-12-28T05:02:36.598Z"
 }
