@@ -1,9 +1,9 @@
 {
-  "version": "2.6.29",
-  "file": "packages/huat-showdown-2.6.29.tar.gz",
-  "sha256": "5f005b98867696b6c934b586479a4bd509f543504ab9155fec887e520f0f550e",
-  "size": 3851305,
-  "notes": "The Comic deck gets its own card back.",
+  "version": "2.6.30",
+  "file": "packages/huat-showdown-2.6.30.tar.gz",
+  "sha256": "faa72700d50bf0e94764d963e799ab15d16c2bac200aeaa45c2884e773da0f7a",
+  "size": 3946892,
+  "notes": "Comic deck: every card gets its own back from 27 new designs. You see new backs first until you've seen all 27, never the same back twice in a row, never the same pair twice. Phone shows a 'Card backs seen' counter.",
   "minApp": "1",
-  "released": "2026-12-28T06:43:00.810Z"
+  "released": "2026-12-29T03:34:23.690Z"
 }
