@@ -1,0 +1,9 @@
+{
+  "version": "2.6.36",
+  "file": "packages/huat-showdown-tv-game-2.6.36.tar.gz",
+  "sha256": "d6bb5c7ba2004aa7a3c82cd05616f624cc1e42f5b56344d2f40d84f68fe069f7",
+  "size": 4025529,
+  "notes": "First Android TV release with self-updating",
+  "minApp": "2.6.36",
+  "released": "2026-12-29T22:57:25.193Z"
+}
