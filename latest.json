@@ -1,9 +1,9 @@
 {
-  "version": "2.6.35",
-  "file": "packages/huat-showdown-2.6.35.tar.gz",
-  "sha256": "3db65408eb4a87cec93157ab6dfd5fe1707634caf648400e02b81842a6725186",
-  "size": 4016409,
-  "notes": "New parties start on the Comic Limited Edition (SFW) deck",
+  "version": "2.6.36",
+  "file": "packages/huat-showdown-2.6.36.tar.gz",
+  "sha256": "75a1d7182b6c20abf797a095062adfdd685e0c72f6456eb28b279921b018a9f7",
+  "size": 4016979,
+  "notes": "Your Cloudflare tunnel token now lives in the Mac Keychain instead of a plain-text file",
   "minApp": "1",
-  "released": "2026-12-29T13:33:46.863Z"
+  "released": "2026-12-29T22:41:23.201Z"
 }
