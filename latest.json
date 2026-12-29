@@ -1,9 +1,9 @@
 {
-  "version": "2.6.33",
-  "file": "packages/huat-showdown-2.6.33.tar.gz",
-  "sha256": "8bb657ee568601378a1be286f891c7d80af18f5b65946bd63a1369002d7fbe64",
-  "size": 4016399,
-  "notes": "New lion on the Lion Dance Paparazzi card back",
+  "version": "2.6.34",
+  "file": "packages/huat-showdown-2.6.34.tar.gz",
+  "sha256": "6e547efe961027e47910d5600f3feaddd8c751c3615f9f3ac30a4a916ec49e60",
+  "size": 4016404,
+  "notes": "Court cards, Yam seng mode and Secret zodiac powers are on by default for new parties",
   "minApp": "1",
-  "released": "2026-12-29T11:19:12.244Z"
+  "released": "2026-12-29T12:40:21.481Z"
 }
