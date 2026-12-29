@@ -1,9 +1,9 @@
 {
-  "version": "2.6.32",
-  "file": "packages/huat-showdown-2.6.32.tar.gz",
-  "sha256": "e791d68d3ff7d9dd9fb507b36f54ec759532976ff4d6a309acfb88286cc3249a",
-  "size": 3947139,
-  "notes": "Card back wording from Settings now goes on the top, left and right of the border. The bottom always says APOLLO RESEARCH STUDIO.",
+  "version": "2.6.33",
+  "file": "packages/huat-showdown-2.6.33.tar.gz",
+  "sha256": "8bb657ee568601378a1be286f891c7d80af18f5b65946bd63a1369002d7fbe64",
+  "size": 4016399,
+  "notes": "New lion on the Lion Dance Paparazzi card back",
   "minApp": "1",
-  "released": "2026-12-29T08:19:02.864Z"
+  "released": "2026-12-29T11:19:12.244Z"
 }
