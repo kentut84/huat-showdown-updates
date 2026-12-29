@@ -1,9 +1,9 @@
 {
-  "version": "2.6.30",
-  "file": "packages/huat-showdown-2.6.30.tar.gz",
-  "sha256": "faa72700d50bf0e94764d963e799ab15d16c2bac200aeaa45c2884e773da0f7a",
-  "size": 3946892,
-  "notes": "Comic deck: every card gets its own back from 27 new designs. You see new backs first until you've seen all 27, never the same back twice in a row, never the same pair twice. Phone shows a 'Card backs seen' counter.",
+  "version": "2.6.31",
+  "file": "packages/huat-showdown-2.6.31.tar.gz",
+  "sha256": "b5bb0c1063420586db20ef158a9647ddad811d3e4ff4623f03e2526f7bd04c06",
+  "size": 3947064,
+  "notes": "Pressing Y again while the yam seng recording is playing now does nothing. Wait for it to finish, then Y works again.",
   "minApp": "1",
-  "released": "2026-12-29T03:34:23.690Z"
+  "released": "2026-12-29T08:14:58.041Z"
 }
