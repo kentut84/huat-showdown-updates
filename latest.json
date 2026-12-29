@@ -1,9 +1,9 @@
 {
-  "version": "2.6.34",
-  "file": "packages/huat-showdown-2.6.34.tar.gz",
-  "sha256": "6e547efe961027e47910d5600f3feaddd8c751c3615f9f3ac30a4a916ec49e60",
-  "size": 4016404,
-  "notes": "Court cards, Yam seng mode and Secret zodiac powers are on by default for new parties",
+  "version": "2.6.35",
+  "file": "packages/huat-showdown-2.6.35.tar.gz",
+  "sha256": "3db65408eb4a87cec93157ab6dfd5fe1707634caf648400e02b81842a6725186",
+  "size": 4016409,
+  "notes": "New parties start on the Comic Limited Edition (SFW) deck",
   "minApp": "1",
-  "released": "2026-12-29T12:40:21.481Z"
+  "released": "2026-12-29T13:33:46.863Z"
 }
