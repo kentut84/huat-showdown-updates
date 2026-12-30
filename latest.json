@@ -1,9 +1,9 @@
 {
-  "version": "2.6.38",
-  "file": "packages/huat-showdown-2.6.38.tar.gz",
-  "sha256": "c1d0fd47af319b0180c6002cd1a479431f5816c8ba3a972d26f1f2dd78e4cfcd",
-  "size": 4018263,
-  "notes": "Sound off no longer silences the yam seng voice; it has its own switch in Settings",
+  "version": "2.6.39",
+  "file": "packages/huat-showdown-2.6.39.tar.gz",
+  "sha256": "026e72b89d5dd1638dfb662973b8dcc3f92f49c6225eb94e083a3f5d0c33504f",
+  "size": 4018324,
+  "notes": "Clicking anywhere outside Settings closes it",
   "minApp": "1",
-  "released": "2026-12-30T14:10:42.743Z"
+  "released": "2026-12-30T14:17:08.436Z"
 }
