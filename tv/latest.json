@@ -1,9 +1,9 @@
 {
-  "version": "2.6.37",
-  "file": "packages/huat-showdown-tv-game-2.6.37.tar.gz",
-  "sha256": "a7f9b0d57616a1d366bfa4a96ce342acb1026528eedbfcf3a42e314b0c6f1866",
-  "size": 4026509,
-  "notes": "Phones now ask Male or Female when joining, ready for the gents pin-ups on the NSFW deck",
+  "version": "2.6.38",
+  "file": "packages/huat-showdown-tv-game-2.6.38.tar.gz",
+  "sha256": "a150fb147c9a267822d6117ff8db7e9d78e750c44cf9ce8c9fa22e4186e36c06",
+  "size": 4026550,
+  "notes": "Sound off no longer silences the yam seng voice; it has its own switch in Settings",
   "minApp": "2.6.36",
-  "released": "2026-12-30T01:02:59.982Z"
+  "released": "2026-12-30T14:11:14.963Z"
 }
