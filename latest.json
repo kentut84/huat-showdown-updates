@@ -1,9 +1,9 @@
 {
-  "version": "2.6.36",
-  "file": "packages/huat-showdown-2.6.36.tar.gz",
-  "sha256": "75a1d7182b6c20abf797a095062adfdd685e0c72f6456eb28b279921b018a9f7",
-  "size": 4016979,
-  "notes": "Your Cloudflare tunnel token now lives in the Mac Keychain instead of a plain-text file",
+  "version": "2.6.37",
+  "file": "packages/huat-showdown-2.6.37.tar.gz",
+  "sha256": "bc3a9a3c3c18dcf6837d8666b4f6f6247afba28b78fbdfa4eb3ec1f87368ac01",
+  "size": 4018220,
+  "notes": "Phones now ask Male or Female when joining, ready for the gents pin-ups on the NSFW deck",
   "minApp": "1",
-  "released": "2026-12-29T22:41:23.201Z"
+  "released": "2026-12-30T01:02:35.257Z"
 }
