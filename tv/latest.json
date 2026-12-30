@@ -1,9 +1,9 @@
 {
-  "version": "2.6.39",
-  "file": "packages/huat-showdown-tv-game-2.6.39.tar.gz",
-  "sha256": "dae10dd4e3b8d48bc55cb969bff7163f34b92ad4c91219bdfb01c5682bcf5607",
-  "size": 4026612,
-  "notes": "Clicking anywhere outside Settings closes it",
+  "version": "2.6.40",
+  "file": "packages/huat-showdown-tv-game-2.6.40.tar.gz",
+  "sha256": "3981616a903d42b97e8b4b13413cdeb067598bf9ab160bd5e508c9017ef04df8",
+  "size": 4027782,
+  "notes": "A funny pause screen with a rejoin QR code",
   "minApp": "2.6.36",
-  "released": "2026-12-30T14:17:23.708Z"
+  "released": "2026-12-30T14:32:20.873Z"
 }
