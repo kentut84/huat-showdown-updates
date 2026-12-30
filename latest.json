@@ -1,9 +1,9 @@
 {
-  "version": "2.6.39",
-  "file": "packages/huat-showdown-2.6.39.tar.gz",
-  "sha256": "026e72b89d5dd1638dfb662973b8dcc3f92f49c6225eb94e083a3f5d0c33504f",
-  "size": 4018324,
-  "notes": "Clicking anywhere outside Settings closes it",
+  "version": "2.6.40",
+  "file": "packages/huat-showdown-2.6.40.tar.gz",
+  "sha256": "9578f6417020d181a579c83030f034427b6587e43168d3291fee9b761b230212",
+  "size": 4019484,
+  "notes": "A funny pause screen with a rejoin QR code",
   "minApp": "1",
-  "released": "2026-12-30T14:17:08.436Z"
+  "released": "2026-12-30T14:32:14.910Z"
 }
