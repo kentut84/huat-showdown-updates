@@ -1,9 +1,9 @@
 {
-  "version": "2.6.41",
-  "file": "packages/huat-showdown-2.6.41.tar.gz",
-  "sha256": "c75b7446894b80c49df1a722d64f5b1e10644f26efba292bd9229b3c80df3482",
-  "size": 6141799,
+  "version": "2.6.42",
+  "file": "packages/huat-showdown-2.6.42.tar.gz",
+  "sha256": "6d988a6e4d7b91e329e5ff5c84e08023ffa6fc35cfce4ea5660de8869f33318e",
+  "size": 4020103,
   "notes": "Money in angpow dollars, bigger cards, smoother phones after sleep, Comic card backs fix",
   "minApp": "1",
-  "released": "2027-01-02T04:13:33.538Z"
+  "released": "2027-01-02T04:14:55.520Z"
 }
