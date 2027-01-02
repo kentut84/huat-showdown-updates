@@ -1,9 +1,9 @@
 {
-  "version": "2.6.40",
-  "file": "packages/huat-showdown-tv-game-2.6.40.tar.gz",
-  "sha256": "3981616a903d42b97e8b4b13413cdeb067598bf9ab160bd5e508c9017ef04df8",
-  "size": 4027782,
-  "notes": "A funny pause screen with a rejoin QR code",
+  "version": "2.6.42",
+  "file": "packages/huat-showdown-tv-game-2.6.42.tar.gz",
+  "sha256": "817806d99f3df652199c01a4a526b8d821f4a0a9ba555a3d4bbacc89f817fd52",
+  "size": 4028549,
+  "notes": "Money in angpow dollars, bigger cards, smoother phones after sleep, Comic card backs fix",
   "minApp": "2.6.36",
-  "released": "2026-12-30T14:32:20.873Z"
+  "released": "2027-01-02T04:15:36.658Z"
 }
